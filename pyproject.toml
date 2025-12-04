@@ -1,0 +1,20 @@
+[project]
+name = "optim4ai"
+version = "0.1.0"
+authors = [{ name = "Xavier Olive", email = "git@xoolive.org" }]
+description = "Optimisation for Artificial Intelligence"
+readme = "readme.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "docplex>=2.30.251",
+    "facile>=1.6",
+    "gurobipy>=13.0.0",
+    "matplotlib>=3.10.7",
+    "mypy>=1.19.0",
+    "numpy>=2.3.5",
+    "pulp>=3.3.0",
+    "ruff>=0.14.7",
+    "scipy>=1.16.3",
+    "torch>=2.9.1",
+    "tqdm>=4.67.1",
+]

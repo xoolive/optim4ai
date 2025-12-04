@@ -11,13 +11,23 @@ You will need to set up **by yourself** the following pieces:
 - Download and install [Visual Studio Code](https://code.visualstudio.com/).  
   If you already have Visual Studio Code, install the latest version.
 
-- the `pixi` tool: you will get installation instructions [here](https://pixi.sh/latest/).  
-  For Windows, follow the "PowerShell" instructions (look for a PowerShell on your system, it's there I promise.)  
-  For those who already know a little, `pixi` is a minimal tool providing environments similar to Anaconda, but we will not use Anaconda;
+- Install either `pixi` or `uv` to manage your Python environments:
 
-<div class="alert alert-warning">
-<b>Warning</b> If you already have anaconda, and see when you open the terminal your line starting with <code>(base)</code>:<br/> <code>conda config --set auto_activate_base false</code> 
-</div>
+  - **Option 1:** pixi (similar to Anaconda)
+
+    You will get installation instructions [here](https://pixi.sh/latest/).  
+    For Windows, follow the "PowerShell" instructions (look for a PowerShell on your system, it's there I promise.)
+    For those who already know a little, `pixi` is a minimal tool providing environments similar to Anaconda, but we will not use Anaconda;
+
+    <div class="alert alert-warning">
+    <b>Warning</b> If you already have anaconda, and see when you open the terminal your line starting with <code>(base)</code>:<br/> <code>conda config --set auto_activate_base false</code>
+    </div>
+
+  - **Option 2:** uv (more modern version)
+
+    You will get installation instructions [here](https://docs.astral.sh/uv/getting-started/installation/).  
+    For Windows, follow the "PowerShell" instructions (look for a PowerShell on your system, it's there I promise.)
+    For those who already know a little, `uv` is a minimal tool providing environments similar to Anaconda, but we will not use Anaconda;
 
 - understand that you will need a terminal for cloning learning materials, installing dependencies and more.
 
@@ -45,10 +55,22 @@ You will need to set up **by yourself** the following pieces:
   git clone https://github.com/xoolive/optim4ai
   ```
 
-  **Windows users** should install the dependencies within their Ubuntu subsystem.
+- sync the environment to install dependencies:
 
-  You may move the folder at any time if you prefer to keep things sorted differently on your computer.
+  - with `pixi`:
 
-- install the dependencies with pip when needed
+    ```sh
+    cd optim4ai
+    pixi run python
+    ```
+
+  - with `uv`:
+
+    ```sh
+    cd optim4ai
+    uv sync
+    ```
+
+- install missing dependencies with pip when needed
 
 [« Previous](.) \| [Up ↑](.) \| [Next »](./introduction)

@@ -4,7 +4,7 @@ This is a four-day course about **optimisation topics for artificial intelligenc
 
 Classes consist of simple text on this website and of interactive Jupyter notebooks designed to illustrate studied concepts.
 
-**Intermediate Python literacy** is required. You are expected to be able to install [Visual Studio Code](https://code.visualstudio.com/) and an [Anaconda](https://www.anaconda.com/products/individual) distribution, be aware of Python versions, create an environment based on a list of requirements, run Jupyter notebooks and ensure a standalone Python file runs without error.
+**Intermediate Python literacy** is required. You are expected to be able to install [Visual Studio Code](https://code.visualstudio.com/), be aware of Python versions, create an environment based on a list of requirements, run Jupyter notebooks and ensure a standalone Python file runs without error.
 
 The evaluation is based on:
 

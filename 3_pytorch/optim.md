@@ -27,7 +27,7 @@ for i in tqdm(range(n_epochs)):
     loss = criterion(t0)
     loss.backward()
     loss_values.append(loss.cpu().detach().numpy().item())
-    history.append(t0.cpu().detach())
+    history.append(t0.detach().cpu().clone())
 
     optimizer.step()
     optimizer.zero_grad()
@@ -83,7 +83,7 @@ for i in tqdm(range(n_epochs)):
     loss = criterion(t0)
     loss.backward()
     loss_values.append(loss.cpu().detach().numpy().item())
-    history.append(t0.cpu().detach())
+    history.append(t0.detach().cpu().clone())
 
     optimizer.step()
     optimizer.zero_grad()
@@ -139,7 +139,7 @@ def closure():
     loss = criterion(t0)
 
     loss_values.append(loss.cpu().detach().numpy().item())
-    history.append(t0.cpu().detach())
+    history.append(t0.detach().cpu().clone())
 
     loss.backward()
     return loss

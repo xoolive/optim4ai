@@ -21,7 +21,7 @@ on_off = np.empty((duration, n), dtype=object)
 for t in range(duration):
     for c in range(n):
         prod[t, c] = pulp.LpVariable(f"prod_{t}_{c}", 0, p_max[c])
-        on_off[t, c] = pulp.LpVariable(f"on_off_{t}_{c}", cat="binary")
+        on_off[t, c] = pulp.LpVariable(f"on_off_{t}_{c}", cat=pulp.LpBinary)
 
 
 # --- Problem definition

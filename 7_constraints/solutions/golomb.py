@@ -2,6 +2,7 @@ import facile
 
 
 def golomb(n: int) -> facile.Solution:
+    assert n > 2, "A Golomb ruler must have more than two marks in this model"
     ticks = [facile.variable(range(2 ** n)) for i in range(n)]
 
     # First tick at the start of the ruler
